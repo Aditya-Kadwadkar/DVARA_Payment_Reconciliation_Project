@@ -1,0 +1,291 @@
+{
+  "evaluated_at": "2026-12-09T23:59:34",
+  "total_seeded_errors": 880,
+  "total_correctly_detected": 858,
+  "total_missed_errors": 22,
+  "total_false_positives": 10,
+  "false_matches_count": 0,
+  "overall_precision": 0.9885,
+  "overall_recall": 0.975,
+  "overall_f1_score": 0.9817,
+  "per_error_metrics": [
+    {
+      "error_type": "MISSING_SETTLEMENT",
+      "seeded_count": 220,
+      "predicted_count": 230,
+      "true_positives": 220,
+      "false_positives": 10,
+      "missed_errors": 0,
+      "precision": 0.9565,
+      "recall": 1.0,
+      "f1_score": 0.9778
+    },
+    {
+      "error_type": "DUPLICATE_SETTLEMENT",
+      "seeded_count": 140,
+      "predicted_count": 140,
+      "true_positives": 140,
+      "false_positives": 0,
+      "missed_errors": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "error_type": "AMOUNT_MISMATCH",
+      "seeded_count": 180,
+      "predicted_count": 168,
+      "true_positives": 168,
+      "false_positives": 0,
+      "missed_errors": 12,
+      "precision": 1.0,
+      "recall": 0.9333,
+      "f1_score": 0.9655
+    },
+    {
+      "error_type": "LATE_SETTLEMENT",
+      "seeded_count": 170,
+      "predicted_count": 170,
+      "true_positives": 170,
+      "false_positives": 0,
+      "missed_errors": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "error_type": "REFERENCE_MISMATCH",
+      "seeded_count": 170,
+      "predicted_count": 160,
+      "true_positives": 160,
+      "false_positives": 0,
+      "missed_errors": 10,
+      "precision": 1.0,
+      "recall": 0.9412,
+      "f1_score": 0.9697
+    }
+  ],
+  "false_matches_sample": [],
+  "missed_errors_sample": [
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120500115",
+      "settlement_id": "STL20261205000113",
+      "original_reference": "NAC26120500011526",
+      "modified_reference": "NAC26120500011526",
+      "expected_amount": 1500.0,
+      "actual_amount": 1496.0,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120400194",
+      "settlement_id": "STL20261204000191",
+      "original_reference": "NEF26120400019490",
+      "modified_reference": "NEF26120400019490",
+      "expected_amount": 2500.0,
+      "actual_amount": 2496.0,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120100226",
+      "settlement_id": "STL20261201000220",
+      "original_reference": "IMP26120100022619",
+      "modified_reference": "IMP26120100022619",
+      "expected_amount": 1500.0,
+      "actual_amount": 1496.0,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "REFERENCE_MISMATCH",
+      "transaction_id": "TXN2026120400264",
+      "settlement_id": "STL20261204000258",
+      "original_reference": "IMP26120400026494",
+      "modified_reference": "IMP26120",
+      "expected_amount": 500.0,
+      "actual_amount": 500.0,
+      "description": "Reference altered (severe_truncation_8chars): IMP26120400026494 -> IMP26120."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120200297",
+      "settlement_id": "STL20261202000288",
+      "original_reference": "UPI26120200029723",
+      "modified_reference": "UPI26120200029723",
+      "expected_amount": 17005.66,
+      "actual_amount": 17001.66,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120100306",
+      "settlement_id": "STL20261201000297",
+      "original_reference": "UPI26120100030611",
+      "modified_reference": "UPI26120100030611",
+      "expected_amount": 2281.5,
+      "actual_amount": 2277.5,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120200347",
+      "settlement_id": "STL20261202000336",
+      "original_reference": "UPI26120200034746",
+      "modified_reference": "UPI26120200034746",
+      "expected_amount": 3500.0,
+      "actual_amount": 3496.0,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120500520",
+      "settlement_id": "STL20261205000511",
+      "original_reference": "UPI26120500052039",
+      "modified_reference": "UPI26120500052039",
+      "expected_amount": 2000.0,
+      "actual_amount": 1996.0,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120200527",
+      "settlement_id": "STL20261202000518",
+      "original_reference": "UPI26120200052771",
+      "modified_reference": "UPI26120200052771",
+      "expected_amount": 1250.0,
+      "actual_amount": 1246.52,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120300528",
+      "settlement_id": "STL20261203000519",
+      "original_reference": "UPI26120300052845",
+      "modified_reference": "UPI26120300052845",
+      "expected_amount": 1250.0,
+      "actual_amount": 1247.14,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120500535",
+      "settlement_id": "STL20261205000526",
+      "original_reference": "UPI26120500053572",
+      "modified_reference": "UPI26120500053572",
+      "expected_amount": 14288.26,
+      "actual_amount": 14284.26,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120400549",
+      "settlement_id": "STL20261204000539",
+      "original_reference": "UPI26120400054945",
+      "modified_reference": "UPI26120400054945",
+      "expected_amount": 1500.0,
+      "actual_amount": 1496.32,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "AMOUNT_MISMATCH",
+      "transaction_id": "TXN2026120400599",
+      "settlement_id": "STL20261204000588",
+      "original_reference": "NAC26120400059930",
+      "modified_reference": "NAC26120400059930",
+      "expected_amount": 7371.62,
+      "actual_amount": 7367.62,
+      "description": "Subtle short-settlement within 0.5% tolerance edge."
+    },
+    {
+      "seeded_error_type": "REFERENCE_MISMATCH",
+      "transaction_id": "TXN2026120100636",
+      "settlement_id": "STL20261201000625",
+      "original_reference": "UPI26120100063669",
+      "modified_reference": "UPI26120",
+      "expected_amount": 3500.0,
+      "actual_amount": 3500.0,
+      "description": "Reference altered (severe_truncation_8chars): UPI26120100063669 -> UPI26120."
+    },
+    {
+      "seeded_error_type": "REFERENCE_MISMATCH",
+      "transaction_id": "TXN2026120400964",
+      "settlement_id": "STL20261204000950",
+      "original_reference": "NEF26120400096415",
+      "modified_reference": "NEF2Z12Y40009X4X5",
+      "expected_amount": 1250.0,
+      "actual_amount": 1250.0,
+      "description": "Reference altered (multi_char_corruption): NEF26120400096415 -> NEF2Z12Y40009X4X5."
+    },
+    {
+      "seeded_error_type": "REFERENCE_MISMATCH",
+      "transaction_id": "TXN2026120201442",
+      "settlement_id": "STL20261202001428",
+      "original_reference": "UPI26120200144244",
+      "modified_reference": "UPI26120",
+      "expected_amount": 1500.0,
+      "actual_amount": 1500.0,
+      "description": "Reference altered (severe_truncation_8chars): UPI26120200144244 -> UPI26120."
+    },
+    {
+      "seeded_error_type": "REFERENCE_MISMATCH",
+      "transaction_id": "TXN2026120301628",
+      "settlement_id": "STL20261203001608",
+      "original_reference": "UPI26120300162843",
+      "modified_reference": "UPI26829X00167843",
+      "expected_amount": 3500.0,
+      "actual_amount": 3500.0,
+      "description": "Reference altered (multi_char_corruption): UPI26120300162843 -> UPI26829X00167843."
+    },
+    {
+      "seeded_error_type": "REFERENCE_MISMATCH",
+      "transaction_id": "TXN2026120201707",
+      "settlement_id": "STL20261202001686",
+      "original_reference": "IMP26120200170753",
+      "modified_reference": "IMP26120",
+      "expected_amount": 1250.0,
+      "actual_amount": 1250.0,
+      "description": "Reference altered (severe_truncation_8chars): IMP26120200170753 -> IMP26120."
+    },
+    {
+      "seeded_error_type": "REFERENCE_MISMATCH",
+      "transaction_id": "TXN2026120501820",
+      "settlement_id": "STL20261205001800",
+      "original_reference": "UPI26120500182050",
+      "modified_reference": "UPI26120",
+      "expected_amount": 1250.0,
+      "actual_amount": 1250.0,
+      "description": "Reference altered (severe_truncation_8chars): UPI26120500182050 -> UPI26120."
+    },
+    {
+      "seeded_error_type": "REFERENCE_MISMATCH",
+      "transaction_id": "TXN2026120201957",
+      "settlement_id": "STL20261202001935",
+      "original_reference": "UPI26120200195775",
+      "modified_reference": "UPI26120",
+      "expected_amount": 5000.0,
+      "actual_amount": 5000.0,
+      "description": "Reference altered (severe_truncation_8chars): UPI26120200195775 -> UPI26120."
+    },
+    {
+      "seeded_error_type": "REFERENCE_MISMATCH",
+      "transaction_id": "TXN2026120402044",
+      "settlement_id": "STL20261204002021",
+      "original_reference": "IMP26120400204424",
+      "modified_reference": "IMP26Y9040X704424",
+      "expected_amount": 2500.0,
+      "actual_amount": 2500.0,
+      "description": "Reference altered (multi_char_corruption): IMP26120400204424 -> IMP26Y9040X704424."
+    },
+    {
+      "seeded_error_type": "REFERENCE_MISMATCH",
+      "transaction_id": "TXN2026120402194",
+      "settlement_id": "STL20261204002173",
+      "original_reference": "IMP26120400219481",
+      "modified_reference": "IMP26120",
+      "expected_amount": 1000.0,
+      "actual_amount": 1000.0,
+      "description": "Reference altered (severe_truncation_8chars): IMP26120400219481 -> IMP26120."
+    }
+  ]
+}

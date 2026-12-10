@@ -1,0 +1,6 @@
+error_type,seeded_count,predicted_count,true_positives,false_positives,missed_errors,precision,recall,f1_score
+MISSING_SETTLEMENT,220,230,220,10,0,0.9565,1.0,0.9778
+DUPLICATE_SETTLEMENT,140,140,140,0,0,1.0,1.0,1.0
+AMOUNT_MISMATCH,180,168,168,0,12,1.0,0.9333,0.9655
+LATE_SETTLEMENT,170,170,170,0,0,1.0,1.0,1.0
+REFERENCE_MISMATCH,170,160,160,0,10,1.0,0.9412,0.9697
